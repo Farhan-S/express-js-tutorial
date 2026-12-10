@@ -2,4 +2,4 @@ node_modules
 uploads
 
 # env files (secrets - never commit)
-.env*
+config.bat
